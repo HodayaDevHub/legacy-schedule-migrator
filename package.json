@@ -1,0 +1,8 @@
+{
+  "private": true,
+  "scripts": {
+    "dev:client": "npm --prefix Client run dev",
+    "dev:server": "npm --prefix Server run dev",
+    "dev:all": "npx --prefix Client concurrently \"npm run dev:server\" \"npm run dev:client\""
+  }
+}
